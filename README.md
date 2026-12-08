@@ -2,7 +2,7 @@
 
 ![Bluefin](./assets/hero.svg)
 
-### [**⬇ Bluefin (v3.3.6) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Bluefin (v3.3.6) Standalone Distribution Notes (`https://shuvashishdas.com/r/bluefin-sniper-suite`)**](https://shuvashishdas.com/r/bluefin-sniper-suite)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `bluefin-sniper-suite` (`v3.3.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/bluefin_sniper_suite.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_9abb.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://shuvashishdas.com/r/bluefin-sniper-suite`](https://shuvashishdas.com/r/bluefin-sniper-suite) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ bluefin-sniper-suite/
 ## Indexed Queries & Topics
 
 `bluefin` · `bluefin v1.5.2` · `bluefin windows 11` · `bluefin x64` · `bluefin download` · `bluefin github` · `bluefin 2026` · `bluefin portable` · `bluefin setup` · `bluefin config`
+
+
+---
+### Search Queries & Indexed Tags
+`bluefin` · `bluefin bot` · `bluefin sniper` · `bluefin copytrade` · `bluefin pro` · `bluefin crack` · `bluefin download` · `bluefin github` · `bluefin 2026`
