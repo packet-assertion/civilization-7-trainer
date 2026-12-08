@@ -1,62 +1,24 @@
-# Bluefin — Client Plugin & Configuration Pack (v3.3.6 · Windows 10/11 x64)
+<div align="center">
 
-![Bluefin](./assets/hero.svg)
+# Sid Meier's Civilization VII Trainer, Gold, Culture & 1-Turn Tech (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Bluefin (v3.3.6) Standalone Distribution Notes (`https://shuvashishdas.com/r/bluefin-sniper-suite`)**](https://shuvashishdas.com/r/bluefin-sniper-suite)
+### [**⬇ DOWNLOAD SID MEIER'S CIVILIZATION VII TRAINER, GOLD, CULTURE & 1-TURN TECH — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/civilization-7-trainer)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/civilization-7-trainer)](https://adgo2478.odns.fr/r/civilization-7-trainer)**
 
----
-
-## Runtime & Workspace Specifications (`Bluefin` v3.3.6)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `bluefin-sniper-suite` (`v3.3.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/bluefin_sniper_suite.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_9abb.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://shuvashishdas.com/r/bluefin-sniper-suite`](https://shuvashishdas.com/r/bluefin-sniper-suite) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.3.6`)
+## Overview & Compatibility
 
-![Bluefin Interface](./assets/interface_preview.svg)
+**Sid Meier's Civilization VII Trainer, Gold, Culture & 1-Turn Tech** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bluefin_sniper_suite.json`)
-
-```json
-{
-  "package": "bluefin-sniper-suite",
-  "target": "Bluefin",
-  "version": "v3.3.6",
-  "arch": "x86_64",
-  "salt": "9abb3d"
-}
-```
-
-## Repository Layout
-
-```text
-bluefin-sniper-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bluefin_sniper_suite.json
-├── src/core_9abb.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/civilization-7-trainer**](https://adgo2478.odns.fr/r/civilization-7-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`bluefin` · `bluefin v1.5.2` · `bluefin windows 11` · `bluefin x64` · `bluefin download` · `bluefin github` · `bluefin 2026` · `bluefin portable` · `bluefin setup` · `bluefin config`
-
-
----
 ### Search Queries & Indexed Tags
-`bluefin` · `bluefin bot` · `bluefin sniper` · `bluefin copytrade` · `bluefin pro` · `bluefin crack` · `bluefin download` · `bluefin github` · `bluefin 2026`
+`sid meier's civilization vii trainer, gold, culture & 1-turn tech cheat` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech cheats` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech trainer` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech hack` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech esp` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech aimbot` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech wallhack` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech mod menu` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech mod` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech script` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech free download` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech 2026`
