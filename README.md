@@ -2,9 +2,9 @@
 
 # Sid Meier's Civilization VII Trainer, Gold, Culture & 1-Turn Tech (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD SID MEIER'S CIVILIZATION VII TRAINER, GOLD, CULTURE & 1-TURN TECH — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/civilization-7-trainer)
+### [**⬇ DOWNLOAD SID MEIER'S CIVILIZATION VII TRAINER, GOLD, CULTURE & 1-TURN TECH — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/civilization-7-trainer)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/civilization-7-trainer)](https://adgo2478.odns.fr/r/civilization-7-trainer)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rivasco-traiteur.com/r/civilization-7-trainer)](https://rivasco-traiteur.com/r/civilization-7-trainer)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Sid Meier's Civilization VII Trainer, Gold, Culture & 1-Turn Tech** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/civilization-7-trainer**](https://adgo2478.odns.fr/r/civilization-7-trainer)
+- **Direct Download & Setup Portal:** [**https://rivasco-traiteur.com/r/civilization-7-trainer**](https://rivasco-traiteur.com/r/civilization-7-trainer)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
